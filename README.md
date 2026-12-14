@@ -1,8 +1,10 @@
-# CreatorOS (`v0.1.0-alpha`)
+<p align="center">
+  <img src="assets/branding/creatoros-banner.png" alt="CreatorOS v0.1.0-alpha — Built for creators. Powered by agents. An open-source agentic video production framework created by Akshar Sharma." width="100%" />
+</p>
 
-**Built for creators. Powered by agents.**
-
-Created and assembled by **Akshar Sharma** using Google Antigravity.
+<p align="center">
+  <em>Created and assembled by <strong>Akshar Sharma</strong> using Google Antigravity · <code>v0.1.0-alpha</code></em>
+</p>
 
 > An agent-driven video production framework with Step 0 environment preparation, 15 sequential gated production stages, programmatic state validation, 12 external skill packs, a local audio fallback, and 52 curated creative references.
 

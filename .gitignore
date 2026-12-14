@@ -31,7 +31,9 @@ Thumbs.db
 /skills/*
 !/skills/audio-director/
 !/skills/audio-director/**
-/assets/
+/assets/*
+!/assets/branding/
+!/assets/branding/**
 /.venv/
 /references/*
 !/references/README.md
