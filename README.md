@@ -20,6 +20,14 @@ Instead of letting an AI agent improvise an entire video in one opaque pass, I w
 
 ---
 
+## The CreatorOS Workflow
+
+<p align="center">
+  <img src="assets/branding/production-pipeline.png" alt="CreatorOS production pipeline infographic showing Step 00 automated environment setup and 15 gated video production stages across Ideation, Creative Direction, Pre-Production, Production, and Post-Production leading to a human-approved final.mp4." width="100%" />
+</p>
+
+---
+
 ## Quick Start (Agent-First Onboarding)
 
 1. Open the `CreatorOS` folder (or the parent kit folder—CreatorOS auto-detects its root) in **Google Antigravity**, **Claude Code**, **Cursor**, **Windsurf**, or **Gemini CLI**.
