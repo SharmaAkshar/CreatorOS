@@ -1,0 +1,49 @@
+{
+  "name": "studio-porcelain",
+  "description": "Warm porcelain architectural stage with champagne gold accents, soft editorial lighting, and dark serif/sans typography.",
+  "timing": {
+    "fps": 30,
+    "duration": 5,
+    "bpm": 108
+  },
+  "palette": {
+    "background": "#ebe7df",
+    "fog": "#ebe7df",
+    "fogDensity": 0.032,
+    "floor": "#dfd9ce",
+    "gridPrimary": "#c7bfb1",
+    "gridSecondary": "#d8d1c5",
+    "primary": "#1e2430",
+    "accentA": "#d6b36a",
+    "accentB": "#4b5568"
+  },
+  "lighting": {
+    "environmentIntensity": 0.95,
+    "ambientColor": "#fffaf0",
+    "ambientIntensity": 0.55,
+    "keyColor": "#fff8ed",
+    "keyIntensity": 2.6,
+    "rimAColor": "#ffe2ad",
+    "rimAIntensity": 14,
+    "rimBColor": "#b8cce8",
+    "rimBIntensity": 12
+  },
+  "post": {
+    "exposure": 1.02,
+    "bloom": {
+      "enabled": true,
+      "strength": 0.18,
+      "radius": 0.4,
+      "threshold": 0.88
+    }
+  },
+  "typography": {
+    "fontFamily": "'Inter', 'Segoe UI', system-ui, sans-serif",
+    "textColor": "#141821",
+    "mutedColor": "rgba(20, 24, 33, 0.72)",
+    "accentColor": "#9a6f1f",
+    "badgeBg": "rgba(214, 179, 106, 0.22)",
+    "badgeBorder": "rgba(154, 111, 31, 0.45)",
+    "captionBg": "rgba(255, 252, 246, 0.82)"
+  }
+}

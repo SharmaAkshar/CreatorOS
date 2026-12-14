@@ -1,0 +1,80 @@
+{
+  "name": "zelva",
+  "description": "Chiaroscuro 2.5D storybook drama: deep midnight-slate shadows, warm tungsten sunset key lighting, cool steel counter-rims, 24fps pacing, and bold gold-accented captions.",
+  "reference": {
+    "channel": "Zelva",
+    "handle": "@ZelvaStudio",
+    "videos": [
+      "https://www.youtube.com/shorts/TeyquR714aM",
+      "https://www.youtube.com/shorts/4dQZZ1sYVwY",
+      "https://www.youtube.com/shorts/4pz5ogZprEo"
+    ],
+    "width": 1080,
+    "height": 1920,
+    "sourceSampleWidth": 608,
+    "sourceSampleHeight": 1080,
+    "fps": 24,
+    "duration": 105.541667,
+    "aspectRatio": "9:16"
+  },
+  "timing": {
+    "fps": 24,
+    "duration": 5,
+    "bpm": 89
+  },
+  "palette": {
+    "background": "#0f131d",
+    "fog": "#0f131d",
+    "fogDensity": 0.072,
+    "floor": "#141a28",
+    "gridPrimary": "#394c78",
+    "gridSecondary": "#1c263d",
+    "primary": "#e9a09d",
+    "accentA": "#f5b867",
+    "accentB": "#b84a48"
+  },
+  "lighting": {
+    "environmentIntensity": 0.52,
+    "ambientColor": "#394c78",
+    "ambientIntensity": 0.34,
+    "keyColor": "#ffd294",
+    "keyIntensity": 3.4,
+    "rimAColor": "#f5b867",
+    "rimAIntensity": 28,
+    "rimBColor": "#466c97",
+    "rimBIntensity": 22
+  },
+  "post": {
+    "exposure": 1.06,
+    "bloom": {
+      "enabled": true,
+      "strength": 0.36,
+      "radius": 0.65,
+      "threshold": 0.76
+    }
+  },
+  "typography": {
+    "fontFamily": "'Oswald', 'Bahnschrift', 'Arial Narrow', 'Segoe UI', sans-serif",
+    "textColor": "#f7ebd9",
+    "mutedColor": "rgba(233, 214, 192, 0.82)",
+    "accentColor": "#f5c16c",
+    "badgeBg": "rgba(245, 184, 103, 0.16)",
+    "badgeBorder": "rgba(245, 184, 103, 0.48)",
+    "captionBg": "rgba(11, 14, 22, 0.82)"
+  },
+  "pacing": {
+    "medianShotSec": 3.5,
+    "meanShotSec": 4.03,
+    "hookShotSec": 2.88,
+    "flashCutSec": 0.35
+  },
+  "camera": {
+    "framing": "9:16 central band (30%-72% Y), shallow DOF multi-plane parallax",
+    "moves": [
+      "slow push-in",
+      "subtle lateral drift",
+      "over-the-shoulder foreground framing",
+      "zoom/whip-pan/blur transition"
+    ]
+  }
+}

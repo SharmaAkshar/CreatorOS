@@ -1,0 +1,74 @@
+{
+  "name": "yayati-25d",
+  "description": "Hand-inked mythic watercolor-and-gouache 2.5D storybook cinema: warm sandstone, molten gold, royal crimson, sacred ochre, and cold twilight indigo shadows.",
+  "reference": {
+    "title": "The Fire of Yayati",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 60,
+    "aspectRatio": "9:16"
+  },
+  "timing": {
+    "fps": 30,
+    "duration": 60,
+    "bpm": 78
+  },
+  "palette": {
+    "background": "#121118",
+    "fog": "#16141e",
+    "fogDensity": 0.036,
+    "floor": "#221a19",
+    "gridPrimary": "#5e4638",
+    "gridSecondary": "#261d1c",
+    "primary": "#e8cfa6",
+    "accentA": "#f4b956",
+    "accentB": "#9e2a2b"
+  },
+  "lighting": {
+    "environmentIntensity": 0.45,
+    "ambientColor": "#5c6882",
+    "ambientIntensity": 0.55,
+    "keyColor": "#ffd498",
+    "keyIntensity": 2.2,
+    "rimAColor": "#f4b956",
+    "rimAIntensity": 18,
+    "rimBColor": "#637a9c",
+    "rimBIntensity": 14
+  },
+  "post": {
+    "exposure": 1.04,
+    "bloom": {
+      "enabled": true,
+      "strength": 0.34,
+      "radius": 0.62,
+      "threshold": 0.78
+    }
+  },
+  "typography": {
+    "fontFamily": "'Cinzel', 'Georgia', 'Oswald', serif",
+    "textColor": "#f7ecd9",
+    "mutedColor": "rgba(235, 214, 182, 0.85)",
+    "accentColor": "#f4c062",
+    "badgeBg": "rgba(244, 185, 86, 0.16)",
+    "badgeBorder": "rgba(244, 185, 86, 0.52)",
+    "captionBg": "rgba(18, 14, 16, 0.82)"
+  },
+  "pacing": {
+    "shotCount": 10,
+    "meanShotSec": 6.0,
+    "silentVisualBeats": ["Shot 04 (18-24s)", "Shot 07 (37-43s)"]
+  },
+  "camera": {
+    "framing": "9:16 2.5D multi-plane depth stage with articulated watercolor puppets",
+    "moves": [
+      "slow push-in",
+      "crane down",
+      "orbital wipe",
+      "fast dolly forward",
+      "whip-pan montage",
+      "slow pull-back",
+      "gentle tilt up"
+    ]
+  }
+}

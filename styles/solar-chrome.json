@@ -1,0 +1,49 @@
+{
+  "name": "solar-chrome",
+  "description": "High-contrast midnight slate stage with dramatic amber and cobalt split lighting and bold chrome energy.",
+  "timing": {
+    "fps": 30,
+    "duration": 5,
+    "bpm": 128
+  },
+  "palette": {
+    "background": "#080b14",
+    "fog": "#080b14",
+    "fogDensity": 0.055,
+    "floor": "#0b101d",
+    "gridPrimary": "#323d59",
+    "gridSecondary": "#182034",
+    "primary": "#eef2ff",
+    "accentA": "#ff8a1f",
+    "accentB": "#2e7bff"
+  },
+  "lighting": {
+    "environmentIntensity": 0.9,
+    "ambientColor": "#9ab3ff",
+    "ambientIntensity": 0.32,
+    "keyColor": "#fff0db",
+    "keyIntensity": 3.0,
+    "rimAColor": "#ff8a1f",
+    "rimAIntensity": 30,
+    "rimBColor": "#2e7bff",
+    "rimBIntensity": 28
+  },
+  "post": {
+    "exposure": 1.15,
+    "bloom": {
+      "enabled": true,
+      "strength": 0.5,
+      "radius": 0.6,
+      "threshold": 0.68
+    }
+  },
+  "typography": {
+    "fontFamily": "'Inter', 'Segoe UI', system-ui, sans-serif",
+    "textColor": "#f8fafc",
+    "mutedColor": "rgba(226, 232, 240, 0.78)",
+    "accentColor": "#ff9e3d",
+    "badgeBg": "rgba(255, 138, 31, 0.18)",
+    "badgeBorder": "rgba(255, 138, 31, 0.48)",
+    "captionBg": "rgba(8, 11, 20, 0.74)"
+  }
+}

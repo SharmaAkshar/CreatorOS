@@ -1,0 +1,22 @@
+# CreatorOS Optional Python Dependencies (install only what your workflow needs)
+# Requires Python 3.10+
+# After installing playwright, run: python -m playwright install chromium
+
+# --- Cloud Audio Generation (free Microsoft Edge TTS, no API key) ---
+edge-tts==7.4.2
+
+# --- Video Analysis (Step 4 reference probing, OCR, and downloads) ---
+rea-video[ocr]==0.1.0
+opencv-python-headless==4.14.0.94
+onnxruntime==1.32.0
+rapidocr-onnxruntime==1.4.4
+# Note: yt-dlp may also be installed via OS package manager (winget/brew/apt) or pip:
+# yt-dlp
+
+# --- Browser / Scene Verification (webapp-testing) ---
+playwright==1.66.0
+
+# --- Optional Local AI Extras (only install if needed; large downloads) ---
+# rea-video[asr]          # local speech recognition & speaker diarization
+# kokoro-onnx soundfile   # HyperFrames local TTS fallback
+# transformers torch soundfile numpy  # HyperFrames local MusicGen fallback

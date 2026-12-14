@@ -1,0 +1,79 @@
+{
+  "name": "desi-ghibli-kitchen",
+  "description": "Cozy Ghibli-inspired village cooking ASMR: warm hearth-umber shadows, golden-hour window sunlight, terracotta & sage accents, 24fps unhurried pacing, and creamy soft bloom.",
+  "reference": {
+    "channel": "Desi Ghibli Kitchen",
+    "handle": "@desighiblikitchen",
+    "videos": [
+      "https://www.youtube.com/shorts/rtaI1VanI1s",
+      "https://www.youtube.com/shorts/kVuYrycmA70",
+      "https://www.youtube.com/shorts/xp-WheGAaNI"
+    ],
+    "width": 1080,
+    "height": 1920,
+    "sourceSampleWidth": 608,
+    "sourceSampleHeight": 1080,
+    "fps": 24,
+    "duration": 26,
+    "aspectRatio": "9:16"
+  },
+  "timing": {
+    "fps": 24,
+    "duration": 5,
+    "bpm": 84
+  },
+  "palette": {
+    "background": "#241811",
+    "fog": "#2b1d14",
+    "fogDensity": 0.048,
+    "floor": "#2e1f15",
+    "gridPrimary": "#755b41",
+    "gridSecondary": "#493121",
+    "primary": "#f3cd8e",
+    "accentA": "#daa269",
+    "accentB": "#86906d"
+  },
+  "lighting": {
+    "environmentIntensity": 0.95,
+    "ambientColor": "#c58d59",
+    "ambientIntensity": 0.58,
+    "keyColor": "#ffe1ad",
+    "keyIntensity": 3.1,
+    "rimAColor": "#f3cd8e",
+    "rimAIntensity": 24,
+    "rimBColor": "#86906d",
+    "rimBIntensity": 18
+  },
+  "post": {
+    "exposure": 1.14,
+    "bloom": {
+      "enabled": true,
+      "strength": 0.38,
+      "radius": 0.72,
+      "threshold": 0.7
+    }
+  },
+  "typography": {
+    "fontFamily": "'Georgia', 'Palatino Linotype', 'Segoe UI', serif",
+    "textColor": "#f7f3d9",
+    "mutedColor": "rgba(243, 205, 142, 0.84)",
+    "accentColor": "#f3cd8e",
+    "badgeBg": "rgba(218, 162, 105, 0.2)",
+    "badgeBorder": "rgba(243, 205, 142, 0.48)",
+    "captionBg": "rgba(44, 29, 20, 0.78)"
+  },
+  "pacing": {
+    "medianShotSec": 6.37,
+    "meanShotSec": 5.91,
+    "minShotSec": 1.53,
+    "maxShotSec": 8.0
+  },
+  "camera": {
+    "framing": "Intimate macro cooking closeups & warm eye-level family medium shots (9:16)",
+    "moves": [
+      "static observational hold",
+      "ultra-gentle push-in",
+      "macro tabletop 45-deg top-down"
+    ]
+  }
+}

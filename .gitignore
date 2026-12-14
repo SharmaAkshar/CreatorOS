@@ -1,0 +1,39 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# Run outputs & heavy media
+runs/
+output/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.log
+.DS_Store
+Thumbs.db
+
+# Retain the empty run workspace marker only.
+!/runs/
+/runs/*
+!/runs/.gitkeep
+
+# Downloaded skills, local dependency checkouts and generated assets
+/.creatoros/
+/skills/*
+!/skills/audio-director/
+!/skills/audio-director/**
+/assets/
+/.venv/
+/references/*
+!/references/README.md
+!/references/Content Pipeline - References/
+!/references/Content Pipeline - References/**

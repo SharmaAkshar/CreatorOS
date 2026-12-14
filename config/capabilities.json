@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "capabilities": {
+    "core": {
+      "label": "Core CreatorOS",
+      "required": true,
+      "description": "Workspace orchestration, state validation, FFmpeg/ffprobe verification, and fallback audio-director skill.",
+      "tools": ["node>=20", "npm", "git", "ffmpeg", "ffprobe"],
+      "skills": ["skills/audio-director"]
+    },
+    "google-flow": {
+      "label": "Google Flow",
+      "required": false,
+      "description": "Browser-based generative video engine selectable at Step 10.",
+      "accountRequired": "Compatible Google account and Flow access",
+      "tools": [],
+      "skills": ["skills/shot-director"]
+    },
+    "hyperframes": {
+      "label": "HyperFrames",
+      "required": false,
+      "description": "HTML-to-video composition and local headless Chrome rendering engine selectable at Step 10.",
+      "tools": ["node>=22.19", "ffmpeg", "ffprobe"],
+      "skills": [
+        "skills/hyperframes",
+        "skills/hyperframes-cli",
+        "skills/hyperframes-registry",
+        "skills/media-use",
+        "skills/remotion-to-hyperframes"
+      ]
+    },
+    "hyperframes-pro": {
+      "label": "HyperFrames Pro",
+      "required": false,
+      "description": "Template series remixing and frame-by-frame video reversal via HeyGen HyperFrames Pro.",
+      "accountRequired": "HyperFrames Pro subscription and sign-in (`npx hyperframes auth status`)",
+      "tools": ["node>=22.19", "ffmpeg"],
+      "skills": ["skills/style-sampling", "skills/reverse-any-video"]
+    },
+    "remotion": {
+      "label": "Remotion",
+      "required": false,
+      "description": "React-based programmatic video engine selectable at Step 10 (requires separate Remotion workspace/CLI; includes porting skill).",
+      "tools": ["node>=20", "remotion"],
+      "skills": ["skills/remotion-to-hyperframes"]
+    },
+    "threejs": {
+      "label": "Three.js (Local Vite Studio)",
+      "required": false,
+      "description": "Local procedural 3D rendering via Vite, Three.js r186, Playwright Chromium, and FFmpeg.",
+      "npmPackages": ["three", "vite", "playwright"],
+      "tools": ["node>=20", "ffmpeg", "ffprobe"],
+      "skills": ["skills/threejs-skills", "skills/webapp-testing"]
+    },
+    "video-analysis": {
+      "label": "Video Analysis",
+      "required": false,
+      "description": "Step 4 reference downloading, shot probing, OCR decomposition, and frame inspection.",
+      "tools": ["python>=3.10", "yt-dlp", "ffmpeg", "ffprobe", "rea-video"],
+      "pythonPackages": ["rea-video", "opencv-python-headless", "onnxruntime", "rapidocr-onnxruntime"],
+      "optionalEnvKeys": ["GEMINI_API_KEY"],
+      "skills": ["skills/rea-video", "skills/watch", "skills/shot-director"]
+    },
+    "local-transcription": {
+      "label": "Local Transcription",
+      "required": false,
+      "description": "Offline speech-to-text via WhisperX (watch), whisper-cpp (HyperFrames), or rea-video[asr].",
+      "tools": ["python>=3.10"],
+      "optionalTools": ["uv", "whisperx", "whisper-cpp"],
+      "skills": ["skills/watch"]
+    },
+    "cloud-transcription": {
+      "label": "Cloud Transcription",
+      "required": false,
+      "description": "Cloud speech-to-text fallback using Groq or OpenAI Whisper APIs.",
+      "optionalEnvKeys": ["GROQ_API_KEY", "OPENAI_API_KEY"],
+      "skills": ["skills/watch"]
+    },
+    "local-audio": {
+      "label": "Local Audio Generation",
+      "required": false,
+      "description": "Local procedural audio bed, mixing, and loudness mastering via audio-director (plus optional Kokoro/MusicGen).",
+      "tools": ["python>=3.10", "ffmpeg", "ffprobe"],
+      "skills": ["skills/audio-director"]
+    },
+    "cloud-audio": {
+      "label": "Cloud Audio Generation",
+      "required": false,
+      "description": "Neural voiceover synthesis via edge-tts (no API key; sends script text to Microsoft Edge TTS) or optional ElevenLabs/Freesound APIs.",
+      "tools": ["python>=3.10"],
+      "pythonPackages": ["edge-tts"],
+      "optionalEnvKeys": ["ELEVENLABS_API_KEY", "FREESOUND_API_KEY"],
+      "skills": ["skills/audio-director"]
+    }
+  }
+}

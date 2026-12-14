@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "repository": "heygen-com/hyperframes",
+      "credit": "HeyGen",
+      "license": "Apache-2.0",
+      "ref": null,
+      "testedCommit": "e7dd4e6c11a1b2fbc02d2946840625f55c036794",
+      "testedAt": "2026-12-14",
+      "capability": "hyperframes",
+      "runtimeNotes": "Requires Node.js >=22.19 and FFmpeg; style-sampling and reverse-any-video additionally require HyperFrames Pro sign-in.",
+      "skills": [
+        {
+          "source": "skills/hyperframes",
+          "destination": "skills/hyperframes"
+        },
+        {
+          "source": "skills/hyperframes-cli",
+          "destination": "skills/hyperframes-cli"
+        },
+        {
+          "source": "skills/hyperframes-registry",
+          "destination": "skills/hyperframes-registry"
+        },
+        {
+          "source": "skills/media-use",
+          "destination": "skills/media-use"
+        },
+        {
+          "source": "skills/reverse-any-video",
+          "destination": "skills/reverse-any-video"
+        },
+        {
+          "source": "skills/style-sampling",
+          "destination": "skills/style-sampling"
+        },
+        {
+          "source": "skills/remotion-to-hyperframes",
+          "destination": "skills/remotion-to-hyperframes"
+        }
+      ]
+    },
+    {
+      "repository": "JuneYaooo/rea-video",
+      "credit": "JuneYaooo",
+      "license": "Apache-2.0",
+      "ref": null,
+      "testedCommit": "d209d14f9bbe7bdced321b2fa5ef58eb7652381c",
+      "testedAt": "2026-12-14",
+      "capability": "video-analysis",
+      "runtimeNotes": "Requires Python >=3.10, FFmpeg, and rea-video[ocr] with opencv-python-headless (must not have opencv-python installed).",
+      "skills": [
+        {
+          "source": "skills/rea-video",
+          "destination": "skills/rea-video"
+        }
+      ]
+    },
+    {
+      "repository": "bradautomates/claude-video",
+      "credit": "Bradley Bonanno / bradautomates",
+      "license": "MIT",
+      "ref": null,
+      "testedCommit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+      "testedAt": "2026-12-14",
+      "capability": "video-analysis",
+      "runtimeNotes": "Base local frame extraction requires Python >=3.10 and FFmpeg; optional Gemini or WhisperX/Groq/OpenAI backends require explicit setup.",
+      "skills": [
+        {
+          "source": "skills/watch",
+          "destination": "skills/watch"
+        }
+      ]
+    },
+    {
+      "repository": "AustinZ21/cinematic-skills",
+      "credit": "AustinZ21",
+      "license": "MIT",
+      "ref": null,
+      "testedCommit": "0e5b3fe575740cd022d9ffdec7b7568684c885a5",
+      "testedAt": "2026-12-14",
+      "capability": "core",
+      "runtimeNotes": "Reference-only prompting and camera grammar skill; no external runtime required.",
+      "skills": [
+        {
+          "source": "skills/shot-director",
+          "destination": "skills/shot-director"
+        }
+      ]
+    },
+    {
+      "repository": "CloudAI-X/threejs-skills",
+      "credit": "CloudAI-X",
+      "license": "MIT",
+      "ref": null,
+      "testedCommit": "0e181866f095b5f06d005133876e926515390d95",
+      "testedAt": "2026-12-14",
+      "capability": "threejs",
+      "runtimeNotes": "Targets Three.js r186 (aligned with package.json three@0.186.0).",
+      "skills": [
+        {
+          "source": "skills/threejs-animation",
+          "destination": "skills/threejs-skills/threejs-animation"
+        },
+        {
+          "source": "skills/threejs-asset-pipeline",
+          "destination": "skills/threejs-skills/threejs-asset-pipeline"
+        },
+        {
+          "source": "skills/threejs-fundamentals",
+          "destination": "skills/threejs-skills/threejs-fundamentals"
+        },
+        {
+          "source": "skills/threejs-geometry",
+          "destination": "skills/threejs-skills/threejs-geometry"
+        },
+        {
+          "source": "skills/threejs-interaction",
+          "destination": "skills/threejs-skills/threejs-interaction"
+        },
+        {
+          "source": "skills/threejs-lighting",
+          "destination": "skills/threejs-skills/threejs-lighting"
+        },
+        {
+          "source": "skills/threejs-loaders",
+          "destination": "skills/threejs-skills/threejs-loaders"
+        },
+        {
+          "source": "skills/threejs-materials",
+          "destination": "skills/threejs-skills/threejs-materials"
+        },
+        {
+          "source": "skills/threejs-performance",
+          "destination": "skills/threejs-skills/threejs-performance"
+        },
+        {
+          "source": "skills/threejs-postprocessing",
+          "destination": "skills/threejs-skills/threejs-postprocessing"
+        },
+        {
+          "source": "skills/threejs-react-three-fiber",
+          "destination": "skills/threejs-skills/threejs-react-three-fiber"
+        },
+        {
+          "source": "skills/threejs-shaders",
+          "destination": "skills/threejs-skills/threejs-shaders"
+        },
+        {
+          "source": "skills/threejs-textures",
+          "destination": "skills/threejs-skills/threejs-textures"
+        }
+      ]
+    },
+    {
+      "repository": "anthropics/skills",
+      "credit": "Anthropic",
+      "license": "Apache-2.0 (webapp-testing only)",
+      "ref": null,
+      "testedCommit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "testedAt": "2026-12-14",
+      "capability": "threejs",
+      "runtimeNotes": "Requires Python >=3.10 and playwright (with Chromium installed) for browser verification.",
+      "skills": [
+        {
+          "source": "skills/webapp-testing",
+          "destination": "skills/webapp-testing"
+        }
+      ]
+    }
+  ]
+}

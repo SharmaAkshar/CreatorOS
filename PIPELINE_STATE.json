@@ -1,0 +1,23 @@
+{
+  "pipelineVersion": "1.0.0",
+  "currentStep": 1,
+  "status": "ready",
+  "projectSlug": null,
+  "styleSlug": null,
+  "animationTool": null,
+  "totalShots": 0,
+  "currentShot": 0,
+  "approvals": {
+    "step2_script": false,
+    "step3_reference": false,
+    "step6_storyboard": false,
+    "step7_voiceover": false,
+    "step8_breakdown": false,
+    "step10_animationTool": false,
+    "step12_allShots": false,
+    "step15_final": false
+  },
+  "shots": [],
+  "runs": [],
+  "updatedAt": null
+}
